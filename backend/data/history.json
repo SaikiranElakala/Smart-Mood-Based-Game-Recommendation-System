@@ -1,0 +1,2724 @@
+[
+    {
+        "email": ".@",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "timestamp": "2026-05-04 16:00:00"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:1, Social:2",
+        "timestamp": "2026-05-04 16:25:38"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "",
+        "timestamp": "2026-05-04 16:26:24"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "",
+        "timestamp": "2026-05-04 16:26:29"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Sad",
+        "details": "Query: sad...",
+        "timestamp": "2026-05-04 16:26:39"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "timestamp": "2026-05-05 06:34:15"
+    },
+    {
+        "email": "sk@.in",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "timestamp": "2026-05-05 06:41:29"
+    },
+    {
+        "email": "sk@.in",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "timestamp": "2026-05-05 07:00:03"
+    },
+    {
+        "email": "sk@.in",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:1, Social:2",
+        "timestamp": "2026-05-05 07:19:14"
+    },
+    {
+        "email": "sk@.in",
+        "type": "AI Chat",
+        "mood": "Bored",
+        "details": "Query: Bored at home...",
+        "timestamp": "2026-05-05 14:40:20"
+    },
+    {
+        "email": "sk@.in",
+        "type": "Mood Test",
+        "mood": "Angry",
+        "details": "Energy:3, Stress:3, Social:2",
+        "timestamp": "2026-05-05 16:23:05"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: Ready for adventure!...",
+        "timestamp": "2026-05-07 10:56:18"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Stressed",
+        "details": "",
+        "timestamp": "2026-05-07 11:20:16"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "timestamp": "2026-05-07 11:20:32"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "",
+        "timestamp": "2026-05-07 15:44:39"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "timestamp": "2026-05-07 15:44:54"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Sad",
+        "details": "",
+        "timestamp": "2026-05-07 16:23:55"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Angry",
+        "details": "Energy:2, Stress:2, Social:1",
+        "timestamp": "2026-05-07 16:24:44"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Stressed",
+        "details": "",
+        "timestamp": "2026-05-07 16:26:10"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Excited",
+        "details": "Energy:3, Stress:1, Social:1",
+        "timestamp": "2026-05-07 16:27:39"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "",
+        "timestamp": "2026-05-07 16:27:52"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "",
+        "timestamp": "2026-05-07 16:28:02"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:1, Social:1",
+        "timestamp": "2026-05-07 16:32:38"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "",
+        "timestamp": "2026-05-07 16:49:01"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "",
+        "games": [
+            "PUBG: BATTLEGROUNDS",
+            "Dead by Daylight",
+            "BattleBit Remastered",
+            "Hearts of Iron IV",
+            "The Sims\u2122 4"
+        ],
+        "timestamp": "2026-05-07 20:06:02"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "",
+        "games": [
+            "PUBG: BATTLEGROUNDS",
+            "Dead by Daylight",
+            "BattleBit Remastered",
+            "Hearts of Iron IV",
+            "The Sims\u2122 4"
+        ],
+        "timestamp": "2026-05-07 20:11:08"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: HIGH",
+        "games": [
+            "DARK SOULS\u2122 III",
+            "DARK SOULS\u2122: REMASTERED",
+            "Sifu",
+            "Ori and the Will of the Wisps",
+            "Hatsune Miku: Project DIVA Mega Mix+"
+        ],
+        "timestamp": "2026-05-07 20:16:28"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: LOW",
+        "games": [
+            "Cities: Skylines",
+            "Only Up!",
+            "Storyteller",
+            "Overwatch\u00ae 2",
+            "GUILTY GEAR -STRIVE-"
+        ],
+        "timestamp": "2026-05-07 20:16:40"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Stressed",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Call of Duty\u00ae",
+            "Tom Clancy's Rainbow Six\u00ae Siege",
+            "Warframe",
+            "PAYDAY 2",
+            "Project Zomboid"
+        ],
+        "timestamp": "2026-05-07 20:18:02"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: HIGH",
+        "games": [
+            "DARK SOULS\u2122 III",
+            "DARK SOULS\u2122: REMASTERED",
+            "Sifu",
+            "Ori and the Will of the Wisps",
+            "Hatsune Miku: Project DIVA Mega Mix+"
+        ],
+        "timestamp": "2026-05-07 20:23:47"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Bored",
+        "details": "Energy:1, Stress:1, Social:1",
+        "games": [
+            "Remnant II",
+            "Team Fortress 2",
+            "Street Fighter\u2122 6",
+            "Yu-Gi-Oh! Master Duel",
+            "Forza Horizon 4"
+        ],
+        "timestamp": "2026-05-07 20:25:46"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "PUBG: BATTLEGROUNDS",
+            "Dead by Daylight",
+            "BattleBit Remastered",
+            "Hearts of Iron IV",
+            "Ready or Not"
+        ],
+        "timestamp": "2026-05-07 20:38:51"
+    },
+    {
+        "email": ".@",
+        "type": "Mood Test",
+        "mood": "Bored",
+        "details": "Energy:2, Stress:2, Social:1",
+        "games": [
+            "Remnant II",
+            "Team Fortress 2",
+            "Street Fighter\u2122 6",
+            "Yu-Gi-Oh! Master Duel",
+            "Forza Horizon 4"
+        ],
+        "timestamp": "2026-05-07 21:56:59"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Happy",
+        "details": "Query: happy...",
+        "games": [
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "Dota 2",
+            "Phasmophobia",
+            "Sons Of The Forest"
+        ],
+        "timestamp": "2026-05-08 10:49:14"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: Ready for adventure!...",
+        "games": [
+            "PUBG: BATTLEGROUNDS",
+            "Dead by Daylight",
+            "BattleBit Remastered",
+            "Hearts of Iron IV",
+            "The Sims\u2122 4"
+        ],
+        "timestamp": "2026-05-08 10:49:21"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Stressed",
+        "details": "Query: Stressed and tired...",
+        "games": [
+            "Call of Duty\u00ae",
+            "Tom Clancy's Rainbow Six\u00ae Siege",
+            "Warframe",
+            "ELDEN RING",
+            "PAYDAY 2"
+        ],
+        "timestamp": "2026-05-08 10:49:27"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: HIGH",
+        "games": [
+            "Dead Cells",
+            "Sekiro\u2122: Shadows Die Twice - GOTY Edition",
+            "PICO PARK",
+            "A Dance of Fire and Ice",
+            "Kena: Bridge of Spirits"
+        ],
+        "timestamp": "2026-05-08 10:50:09"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "Dota 2",
+            "Phasmophobia",
+            "Sons Of The Forest"
+        ],
+        "timestamp": "2026-05-08 11:02:47"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: Ready for adventure!...",
+        "games": [
+            "PUBG: BATTLEGROUNDS",
+            "Dead by Daylight",
+            "BattleBit Remastered",
+            "Hearts of Iron IV",
+            "The Sims\u2122 4"
+        ],
+        "timestamp": "2026-05-08 11:02:53"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "Dota 2",
+            "Phasmophobia",
+            "Sons Of The Forest"
+        ],
+        "timestamp": "2026-05-08 11:17:58"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Happy",
+        "details": "Query: happy...",
+        "games": [
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "Dota 2",
+            "Phasmophobia",
+            "Sons Of The Forest"
+        ],
+        "timestamp": "2026-05-08 11:18:45"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Angry",
+        "details": "Energy:3, Stress:3, Social:1",
+        "games": [
+            "Apex Legends\u2122",
+            "NARAKA: BLADEPOINT",
+            "FINAL FANTASY XIV Online",
+            "DAVE THE DIVER",
+            "Total War: WARHAMMER III"
+        ],
+        "timestamp": "2026-05-08 11:20:25"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: HIGH",
+        "games": [
+            "Dead Cells",
+            "Sekiro\u2122: Shadows Die Twice - GOTY Edition",
+            "PICO PARK",
+            "A Dance of Fire and Ice",
+            "Kena: Bridge of Spirits"
+        ],
+        "timestamp": "2026-05-08 11:20:51"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Apex Legends\u2122",
+            "NARAKA: BLADEPOINT",
+            "FINAL FANTASY XIV Online",
+            "Total War: WARHAMMER III",
+            "Football Manager 2023"
+        ],
+        "timestamp": "2026-05-08 11:21:06"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: LOW",
+        "games": [
+            "DAVE THE DIVER",
+            "Bloons TD 6",
+            "WWE 2K23",
+            "IdleOn - The Idle MMO",
+            "PlateUp!"
+        ],
+        "timestamp": "2026-05-08 11:21:14"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: LOW",
+        "games": [
+            "Cities: Skylines",
+            "Only Up!",
+            "Storyteller",
+            "Overwatch\u00ae 2",
+            "GUILTY GEAR -STRIVE-"
+        ],
+        "timestamp": "2026-05-08 11:21:31"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "Dota 2",
+            "Phasmophobia",
+            "Sons Of The Forest"
+        ],
+        "timestamp": "2026-05-08 11:21:39"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: HIGH",
+        "games": [
+            "DARK SOULS\u2122 III",
+            "DARK SOULS\u2122: REMASTERED",
+            "Sifu",
+            "Ori and the Will of the Wisps",
+            "Hatsune Miku: Project DIVA Mega Mix+"
+        ],
+        "timestamp": "2026-05-08 11:21:46"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM | Age Group: Adult",
+        "games": [
+            "DOOM Eternal",
+            "Monster Hunter World",
+            "Hades",
+            "Elden Ring",
+            "Total War Warhammer III"
+        ],
+        "timestamp": "2026-05-08 13:13:29"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "games": [
+            "GTA V",
+            "Red Dead Redemption 2",
+            "Cyberpunk 2077",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-05-08 14:02:04"
+    },
+    {
+        "email": "sam@.in",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "games": [
+            "Minecraft",
+            "Roblox",
+            "LEGO Worlds",
+            "Stardew Valley"
+        ],
+        "timestamp": "2026-05-08 14:03:31"
+    },
+    {
+        "email": "sam@.in",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "games": [
+            "Roblox",
+            "LEGO Worlds",
+            "Stardew Valley",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-08 14:06:40"
+    },
+    {
+        "email": "sam@.in",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "games": [
+            "LEGO Worlds",
+            "Roblox",
+            "Stardew Valley",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-08 14:06:56"
+    },
+    {
+        "email": "sam@.in",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "games": [
+            "Stardew Valley",
+            "Roblox",
+            "LEGO Worlds",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-08 14:07:05"
+    },
+    {
+        "email": "sam@.in",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "games": [
+            "Stardew Valley",
+            "Minecraft",
+            "Roblox",
+            "LEGO Worlds"
+        ],
+        "timestamp": "2026-05-08 14:07:47"
+    },
+    {
+        "email": "sam@.in",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, Social:2",
+        "games": [
+            "Stardew Valley",
+            "Roblox",
+            "Minecraft",
+            "LEGO Worlds"
+        ],
+        "timestamp": "2026-05-08 14:07:55"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Hades",
+            "Elden Ring",
+            "DOOM Eternal",
+            "Monster Hunter World"
+        ],
+        "timestamp": "2026-05-08 14:09:13"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Red Dead Redemption 2",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-05-08 14:09:23"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-05-08 14:09:32"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-05-08 14:09:38"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-05-08 14:09:44"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: HIGH",
+        "games": [
+            "GTA V",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-05-08 14:09:51"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Kids",
+        "games": [
+            "Roblox",
+            "LEGO Worlds",
+            "Super Mario Odyssey",
+            "Minecraft",
+            "Stardew Valley"
+        ],
+        "timestamp": "2026-05-08 14:22:25"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Teen",
+        "games": [
+            "Among Us",
+            "Overwatch 2",
+            "Rocket League",
+            "Fortnite",
+            "Ratchet & Clank: Rift Apart"
+        ],
+        "timestamp": "2026-05-08 14:22:41"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "GTA V",
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-05-08 14:22:50"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Adult",
+        "games": [
+            "The Witcher 3: Wild Hunt",
+            "Stardew Valley",
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2",
+            "Civilization VI"
+        ],
+        "timestamp": "2026-05-08 14:22:57"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM",
+        "games": [
+            "Elden Ring",
+            "God of War Ragnar\u00f6k",
+            "Hades",
+            "Monster Hunter World",
+            "DOOM Eternal"
+        ],
+        "timestamp": "2026-05-08 14:23:03"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Elden Ring",
+            "Monster Hunter World",
+            "DOOM Eternal",
+            "Hades",
+            "God of War Ragnar\u00f6k"
+        ],
+        "timestamp": "2026-05-08 14:26:22"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Bored",
+        "details": "Intensity: HIGH, Age: Adult",
+        "games": [
+            "Rust",
+            "DayZ",
+            "ARK Survival Evolved",
+            "Destiny 2"
+        ],
+        "timestamp": "2026-05-08 14:26:41"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Bored",
+        "details": "Intensity: MEDIUM, Age: Adult",
+        "games": [
+            "Valheim",
+            "Kenshi",
+            "Mass Effect Legendary Edition"
+        ],
+        "timestamp": "2026-05-08 14:26:51"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Adult",
+        "games": [
+            "Total War Warhammer III",
+            "Frostpunk"
+        ],
+        "timestamp": "2026-05-08 14:27:17"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: LOW, Age: Young Adult",
+        "games": [
+            "God of War Ragnar\u00f6k",
+            "Hades",
+            "Monster Hunter World",
+            "DOOM Eternal",
+            "Elden Ring"
+        ],
+        "timestamp": "2026-05-08 14:27:30"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: LOW, Age: Kids",
+        "games": [
+            "Minecraft",
+            "Roblox"
+        ],
+        "timestamp": "2026-05-08 14:28:05"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Teen",
+        "games": [
+            "Genshin Impact"
+        ],
+        "timestamp": "2026-05-08 14:34:33"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "God of War Ragnar\u00f6k",
+            "Monster Hunter World",
+            "Elden Ring",
+            "DOOM Eternal",
+            "Hades"
+        ],
+        "timestamp": "2026-05-08 14:48:18"
+    },
+    {
+        "email": ".",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: Ready for adventure!...",
+        "games": [
+            "God of War Ragnar\u00f6k",
+            "Elden Ring",
+            "Monster Hunter World",
+            "Hades",
+            "DOOM Eternal"
+        ],
+        "timestamp": "2026-05-08 14:48:39"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Kids",
+        "games": [
+            "Stardew Valley",
+            "Luigi's Mansion 3",
+            "Roblox",
+            "Minecraft",
+            "LEGO Worlds"
+        ],
+        "timestamp": "2026-05-08 14:49:07"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Teen",
+        "games": [
+            "Ratchet & Clank: Rift Apart",
+            "Overwatch 2",
+            "Among Us",
+            "Fortnite",
+            "Rocket League"
+        ],
+        "timestamp": "2026-05-08 14:49:17"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt",
+            "Red Dead Redemption 2",
+            "GTA V",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-05-08 14:49:28"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Adult",
+        "games": [
+            "GTA V",
+            "Hogwarts Legacy",
+            "Baldur's Gate 3",
+            "Cities Skylines",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-05-08 14:49:46"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Kids",
+        "games": [
+            "Minecraft",
+            "Roblox",
+            "Luigi's Mansion 3",
+            "Stardew Valley",
+            "Super Mario Odyssey"
+        ],
+        "timestamp": "2026-05-08 14:50:18"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Kids",
+        "games": [
+            "Super Smash Bros. Ultimate",
+            "Fall Guys",
+            "Roblox",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-08 14:50:42"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Bored",
+        "details": "Energy:1, Stress:2, AgeFactor:Adult",
+        "games": [
+            "Rust",
+            "ARK Survival Evolved",
+            "DayZ",
+            "Destiny 2",
+            "Kenshi"
+        ],
+        "timestamp": "2026-05-08 14:51:17"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: LOW, Age: Teen",
+        "games": [
+            "Among Us"
+        ],
+        "timestamp": "2026-05-08 14:51:47"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: HIGH, Age: Adult",
+        "games": [
+            "Cyberpunk 2077",
+            "GTA V"
+        ],
+        "timestamp": "2026-05-08 14:52:05"
+    },
+    {
+        "email": ".",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Kids",
+        "games": [
+            "Roblox",
+            "Super Mario Odyssey",
+            "Luigi's Mansion 3",
+            "LEGO Worlds",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-08 14:53:22"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Sad",
+        "details": "Intensity: MEDIUM, Age: Teen",
+        "games": [
+            "Celeste"
+        ],
+        "timestamp": "2026-05-08 14:53:33"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-05-08 15:08:46"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-05-08 15:09:01"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "Cyberpunk 2077",
+            "GTA V"
+        ],
+        "timestamp": "2026-05-08 15:09:19"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "The Witcher 3: Wild Hunt",
+            "Red Dead Redemption 2",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-05-08 15:09:30"
+    },
+    {
+        "email": "sam@.in",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Red Dead Redemption 2",
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt"
+        ],
+        "timestamp": "2026-05-08 15:10:18"
+    },
+    {
+        "email": ".",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Teen",
+        "games": [
+            "Genshin Impact"
+        ],
+        "timestamp": "2026-05-08 15:16:33"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Kids",
+        "games": [
+            "Roblox",
+            "Super Mario Odyssey",
+            "LEGO Worlds",
+            "Minecraft",
+            "Stardew Valley"
+        ],
+        "timestamp": "2026-05-10 10:10:24"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Kids",
+        "games": [
+            "Luigi's Mansion 3",
+            "LEGO Worlds",
+            "Minecraft",
+            "Super Mario Odyssey",
+            "Roblox"
+        ],
+        "timestamp": "2026-05-10 10:10:59"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Kids",
+        "games": [
+            "LEGO Worlds",
+            "Super Mario Odyssey",
+            "Minecraft",
+            "Roblox"
+        ],
+        "timestamp": "2026-05-10 10:11:16"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Angry",
+        "details": "Energy:2, Stress:3, AgeFactor:Kids",
+        "games": [
+            "Roblox",
+            "Super Smash Bros. Ultimate",
+            "Fall Guys",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-10 10:12:06"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Kids",
+        "games": [
+            "Super Mario Odyssey",
+            "LEGO Worlds",
+            "Minecraft",
+            "Luigi's Mansion 3",
+            "Roblox"
+        ],
+        "timestamp": "2026-05-10 10:12:19"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Stressed",
+        "details": "Query: Stressed and tired...",
+        "games": [
+            "Spiritfarer",
+            "Stardew Valley",
+            "Stardew Valley",
+            "Celeste",
+            "Subnautica"
+        ],
+        "timestamp": "2026-05-10 10:12:48"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: LOW, Age: Kids",
+        "games": [
+            "Roblox",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-10 10:20:09"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: LOW, Age: Kids",
+        "games": [
+            "LEGO Worlds",
+            "Minecraft",
+            "Roblox",
+            "Stardew Valley"
+        ],
+        "timestamp": "2026-05-10 10:20:17"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Relaxed",
+        "details": "Intensity: LOW, Age: Young Adult",
+        "games": [
+            "Abz\u00fb",
+            "No Man's Sky"
+        ],
+        "timestamp": "2026-05-10 10:23:17"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Angry",
+        "details": "Energy:2, Stress:3, AgeFactor:Kids",
+        "games": [
+            "Super Smash Bros. Ultimate",
+            "Roblox",
+            "Fall Guys",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-10 10:23:58"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Stressed",
+        "details": "Query: Stressed and tired...",
+        "games": [
+            "Skyrim",
+            "Animal Crossing",
+            "Donut County",
+            "Stardew Valley",
+            "Stardew Valley"
+        ],
+        "timestamp": "2026-05-10 10:24:21"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: Ready for adventure!...",
+        "games": [
+            "Valorant",
+            "PUBG Battlegrounds",
+            "Apex Legends",
+            "Mario Kart 8 Deluxe",
+            "Hades"
+        ],
+        "timestamp": "2026-05-10 10:24:35"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:3, AgeFactor:Teen",
+        "games": [
+            "Overwatch 2",
+            "Among Us"
+        ],
+        "timestamp": "2026-05-10 10:25:15"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Bored",
+        "details": "Energy:3, Stress:3, AgeFactor:Kids",
+        "games": [
+            "Roblox",
+            "Fall Guys",
+            "Super Mario Maker 2",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-10 10:25:37"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Relaxed",
+        "details": "Query: Competitive and sharp...",
+        "games": [
+            "Forza Horizon 5",
+            "Skyrim",
+            "Animal Crossing",
+            "Stardew Valley",
+            "Civilization VI"
+        ],
+        "timestamp": "2026-05-10 10:25:47"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Teen",
+        "games": [
+            "Among Us",
+            "Overwatch 2"
+        ],
+        "timestamp": "2026-05-10 10:26:03"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Bored",
+        "details": "Energy:1, Stress:3, AgeFactor:Kids",
+        "games": [
+            "Super Mario Maker 2",
+            "Fall Guys",
+            "Roblox",
+            "Minecraft"
+        ],
+        "timestamp": "2026-05-10 10:26:40"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:3, Stress:3, AgeFactor:Adult",
+        "games": [
+            "GTA V",
+            "Civilization VI",
+            "Cyberpunk 2077",
+            "Baldur's Gate 3",
+            "Microsoft Flight Simulator"
+        ],
+        "timestamp": "2026-05-10 10:28:08"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Cyberpunk 2077",
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt"
+        ],
+        "timestamp": "2026-05-10 10:29:07"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Bored",
+        "details": "Intensity: MEDIUM, Age: Adult",
+        "games": [
+            "Kenshi",
+            "Valheim",
+            "Mass Effect Legendary Edition"
+        ],
+        "timestamp": "2026-05-10 10:29:22"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Relaxed",
+        "details": "Energy:2, Stress:2, AgeFactor:Adult",
+        "games": [
+            "Fallout 4",
+            "No Man's Sky",
+            "PowerWash Simulator",
+            "Disco Elysium",
+            "Slay the Spire"
+        ],
+        "timestamp": "2026-05-10 10:29:34"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Stressed",
+        "details": "Intensity: HIGH, Age: Adult",
+        "games": [
+            "Slay the Spire",
+            "The Stanley Parable",
+            "Civilization VI",
+            "Subnautica",
+            "Stardew Valley"
+        ],
+        "timestamp": "2026-05-10 10:29:45"
+    },
+    {
+        "email": "marc@",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Elden Ring",
+            "God of War Ragnar\u00f6k",
+            "Hades",
+            "DOOM Eternal",
+            "Monster Hunter World"
+        ],
+        "timestamp": "2026-05-10 10:34:33"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: accomplished...",
+        "games": [
+            "Hades",
+            "Dark Souls III",
+            "Katana ZERO",
+            "Elden Ring",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-05-10 10:35:19"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: annoy...",
+        "games": [
+            "Katana ZERO",
+            "Hades",
+            "Elden Ring",
+            "Apex Legends",
+            "Dark Souls III"
+        ],
+        "timestamp": "2026-05-10 10:35:54"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: accomplish...",
+        "games": [
+            "Katana ZERO",
+            "Dark Souls III",
+            "Apex Legends",
+            "Elden Ring",
+            "Hades"
+        ],
+        "timestamp": "2026-05-10 10:36:22"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: beg...",
+        "games": [
+            "Apex Legends",
+            "Dark Souls III",
+            "Elden Ring",
+            "Hades",
+            "Katana ZERO"
+        ],
+        "timestamp": "2026-05-10 10:36:50"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Bored",
+        "details": "Query: Bored at home...",
+        "games": [
+            "Valheim",
+            "ARK Survival Evolved",
+            "Destiny 2",
+            "Rust",
+            "DayZ"
+        ],
+        "timestamp": "2026-05-10 10:37:05"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Happy",
+        "details": "Query: joy...",
+        "games": [
+            "GTA V",
+            "Cyberpunk 2077",
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-05-10 10:37:23"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: threat...",
+        "games": [
+            "Apex Legends",
+            "Hades",
+            "Katana ZERO",
+            "Dark Souls III",
+            "Elden Ring"
+        ],
+        "timestamp": "2026-05-10 10:37:38"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: passion...",
+        "games": [
+            "DOOM Eternal",
+            "Hades",
+            "Elden Ring",
+            "God of War Ragnar\u00f6k",
+            "Monster Hunter World"
+        ],
+        "timestamp": "2026-05-10 10:38:10"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: redemption...",
+        "games": [
+            "Hades",
+            "Apex Legends",
+            "Elden Ring",
+            "Katana ZERO",
+            "Dark Souls III"
+        ],
+        "timestamp": "2026-05-10 10:38:33"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: magic...",
+        "games": [
+            "Apex Legends",
+            "Hades",
+            "Katana ZERO",
+            "Elden Ring",
+            "Dark Souls III"
+        ],
+        "timestamp": "2026-05-10 10:38:48"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: posessive...",
+        "games": [
+            "Dark Souls III",
+            "Katana ZERO",
+            "Apex Legends",
+            "Elden Ring",
+            "Hades"
+        ],
+        "timestamp": "2026-05-10 10:39:11"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: depression...",
+        "games": [
+            "Elden Ring",
+            "Katana ZERO",
+            "Hades",
+            "Apex Legends",
+            "Dark Souls III"
+        ],
+        "timestamp": "2026-05-10 10:39:24"
+    },
+    {
+        "email": "marc@",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: await...",
+        "games": [
+            "Katana ZERO",
+            "Elden Ring",
+            "Hades",
+            "Dark Souls III",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-05-10 10:39:45"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Bored",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Valheim"
+        ],
+        "timestamp": "2026-05-11 15:34:29"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Adult",
+        "games": [
+            "GTA V",
+            "Microsoft Flight Simulator",
+            "Stardew Valley",
+            "Hogwarts Legacy",
+            "Cities Skylines"
+        ],
+        "timestamp": "2026-05-11 16:39:53"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Adult",
+        "games": [
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077",
+            "Cities Skylines",
+            "Microsoft Flight Simulator",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-05-11 16:40:04"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: LOW, Age: Teen",
+        "games": [
+            "Among Us"
+        ],
+        "timestamp": "2026-05-12 14:52:04"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt"
+        ],
+        "timestamp": "2026-05-12 14:52:10"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "GTA V",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-05-12 14:52:17"
+    },
+    {
+        "email": "admin@moodoutlaw.com",
+        "type": "AI Chat",
+        "mood": "Bored",
+        "details": "Query: Bored at home...",
+        "games": [
+            "Kenshi",
+            "Euro Truck Simulator 2",
+            "Destiny 2",
+            "Sea of Thieves",
+            "Valheim"
+        ],
+        "timestamp": "2026-05-12 14:56:30"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM, Age: Adult",
+        "games": [
+            "The Witcher 3: Wild Hunt",
+            "Baldur's Gate 3",
+            "Hogwarts Legacy",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-05-12 15:35:36"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Kids",
+        "games": [
+            "Luigi's Mansion 3",
+            "Super Mario Odyssey",
+            "Minecraft",
+            "LEGO Worlds",
+            "Stardew Valley"
+        ],
+        "timestamp": "2026-05-12 15:35:59"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Bored",
+        "details": "Energy:3, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "DayZ",
+            "Destiny 2",
+            "Valheim",
+            "Rust",
+            "ARK Survival Evolved"
+        ],
+        "timestamp": "2026-05-12 15:37:06"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Happy",
+        "details": "Query: happy...",
+        "games": [
+            "Baldur's Gate 3",
+            "GTA V",
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-05-12 15:37:27"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: gta...",
+        "games": [
+            "Hades",
+            "Apex Legends",
+            "Dark Souls III",
+            "Katana ZERO",
+            "Elden Ring"
+        ],
+        "timestamp": "2026-05-12 15:37:38"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: gta5...",
+        "games": [
+            "Dark Souls III",
+            "Katana ZERO",
+            "Hades",
+            "Elden Ring",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-05-12 15:37:49"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: gtaV...",
+        "games": [
+            "Elden Ring",
+            "Katana ZERO",
+            "Dark Souls III",
+            "Apex Legends",
+            "Hades"
+        ],
+        "timestamp": "2026-05-12 15:38:12"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: GTA V...",
+        "games": [
+            "Katana ZERO",
+            "Dark Souls III",
+            "Elden Ring",
+            "Hades",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-05-12 15:38:23"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Happy",
+        "details": "Query: happy...",
+        "games": [
+            "Baldur's Gate 3",
+            "GTA V",
+            "Red Dead Redemption 2",
+            "Cyberpunk 2077",
+            "The Witcher 3: Wild Hunt"
+        ],
+        "timestamp": "2026-05-12 15:41:31"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Angry",
+        "details": "Query: cyberpunk...",
+        "games": [
+            "Hades",
+            "Katana ZERO",
+            "Elden Ring",
+            "Dark Souls III",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-05-12 15:41:43"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Bored",
+        "details": "Query: Bored at home...",
+        "games": [
+            "Destiny 2",
+            "ARK Survival Evolved",
+            "Valheim",
+            "Rust",
+            "DayZ"
+        ],
+        "timestamp": "2026-05-12 15:41:58"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "Hades",
+            "Apex Legends",
+            "Elden Ring",
+            "Dark Souls III",
+            "Katana ZERO"
+        ],
+        "timestamp": "2026-05-12 16:13:22"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Angry",
+        "details": "Energy:3, Stress:3, AgeFactor:Young Adult",
+        "games": [
+            "Hades",
+            "Elden Ring",
+            "Katana ZERO",
+            "Dark Souls III",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-05-12 16:14:01"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: Ready for adventure!...",
+        "games": [
+            "DOOM Eternal",
+            "Hades",
+            "Elden Ring",
+            "God of War Ragnar\u00f6k",
+            "Monster Hunter World"
+        ],
+        "timestamp": "2026-05-12 16:15:40"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Teen",
+        "games": [
+            "Genshin Impact"
+        ],
+        "timestamp": "2026-05-15 19:39:01"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Bored",
+        "details": "Query: Bored at home...",
+        "games": [
+            "ARK Survival Evolved",
+            "Destiny 2",
+            "Rust",
+            "DayZ",
+            "Valheim"
+        ],
+        "timestamp": "2026-05-15 19:39:08"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt",
+            "GTA V"
+        ],
+        "timestamp": "2026-05-15 19:39:15"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: LOW, Age: Young Adult",
+        "games": [
+            "The Witcher 3: Wild Hunt",
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2",
+            "GTA V",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-05-25 10:33:55"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "GTA V",
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2",
+            "Cyberpunk 2077",
+            "The Witcher 3: Wild Hunt"
+        ],
+        "timestamp": "2026-05-25 10:34:11"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Dark Souls III",
+            "Apex Legends",
+            "Elden Ring",
+            "Hades",
+            "Katana ZERO"
+        ],
+        "timestamp": "2026-05-25 10:37:32"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:1, AgeFactor:Young Adult",
+        "games": [
+            "Red Dead Redemption 2",
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt",
+            "GTA V",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-05-25 10:37:41"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Bored",
+        "details": "Query: Bored at home...",
+        "games": [
+            "Destiny 2",
+            "DayZ",
+            "Valheim",
+            "Rust",
+            "ARK Survival Evolved"
+        ],
+        "timestamp": "2026-05-25 10:37:51"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Bored",
+        "details": "Query: Bored at home...",
+        "games": [
+            "Valheim",
+            "ARK Survival Evolved",
+            "Destiny 2",
+            "DayZ",
+            "Rust"
+        ],
+        "timestamp": "2026-06-04 17:59:48"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Elden Ring",
+            "Hades",
+            "Apex Legends",
+            "Katana ZERO",
+            "Dark Souls III"
+        ],
+        "timestamp": "2026-06-07 20:13:54"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Red Dead Redemption 2",
+            "Cyberpunk 2077",
+            "GTA V",
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt"
+        ],
+        "timestamp": "2026-06-07 20:14:06"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: Ready for adventure!...",
+        "games": [
+            "Elden Ring",
+            "God of War Ragnar\u00f6k",
+            "Monster Hunter World",
+            "Hades",
+            "DOOM Eternal"
+        ],
+        "timestamp": "2026-06-07 20:14:17"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: HIGH, Age: Adult",
+        "games": [
+            "Resident Evil Village"
+        ],
+        "timestamp": "2026-06-07 20:28:32"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Stressed",
+        "details": "Intensity: LOW, Age: Young Adult",
+        "games": [
+            "No Man's Sky",
+            "Stardew Valley",
+            "Outer Wilds"
+        ],
+        "timestamp": "2026-06-07 20:29:55"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "Elden Ring",
+            "Hades",
+            "Apex Legends",
+            "Dark Souls III",
+            "Katana ZERO"
+        ],
+        "timestamp": "2026-06-08 21:48:53"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: LOW, Age: Young Adult",
+        "games": [
+            "Katana ZERO",
+            "Hades",
+            "Apex Legends",
+            "Dark Souls III",
+            "Elden Ring"
+        ],
+        "timestamp": "2026-06-08 21:49:12"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "Elden Ring",
+            "Dark Souls III",
+            "Katana ZERO",
+            "Hades",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-06-08 21:56:02"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Baldur's Gate 3",
+            "GTA V",
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-06-08 21:56:22"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Baldur's Gate 3",
+            "GTA V",
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-06-08 22:09:14"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Relaxed",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Subnautica",
+            "Fallout 4",
+            "Skyrim",
+            "Abz\u00fb",
+            "No Man's Sky"
+        ],
+        "timestamp": "2026-06-08 22:15:16"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "The Witcher 3: Wild Hunt",
+            "GTA V",
+            "Red Dead Redemption 2",
+            "Cyberpunk 2077",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-06-08 22:15:30"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077",
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2",
+            "GTA V"
+        ],
+        "timestamp": "2026-06-08 22:16:55"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "GTA V",
+            "The Witcher 3: Wild Hunt",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-06-08 22:30:04"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "DOOM Eternal",
+            "God of War Ragnar\u00f6k",
+            "Monster Hunter World",
+            "Hades",
+            "Elden Ring"
+        ],
+        "timestamp": "2026-06-08 22:35:48"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Apex Legends",
+            "Hades",
+            "Elden Ring",
+            "Katana ZERO",
+            "Dark Souls III"
+        ],
+        "timestamp": "2026-06-08 22:41:18"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Red Dead Redemption 2",
+            "GTA V",
+            "Cyberpunk 2077",
+            "The Witcher 3: Wild Hunt",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-06-08 22:41:43"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "GTA V",
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2",
+            "Cyberpunk 2077",
+            "The Witcher 3: Wild Hunt"
+        ],
+        "timestamp": "2026-06-08 22:41:58"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "DOOM Eternal",
+            "God of War Ragnar\u00f6k",
+            "Hades",
+            "Monster Hunter World",
+            "Elden Ring"
+        ],
+        "timestamp": "2026-06-08 22:51:24"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077",
+            "GTA V",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-06-08 22:57:16"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "GTA V",
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-06-08 23:03:15"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: HIGH, Age: Adult",
+        "games": [
+            "GTA V",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-06-08 23:05:00"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "DOOM Eternal",
+            "Hades",
+            "Monster Hunter World",
+            "God of War Ragnar\u00f6k",
+            "Elden Ring"
+        ],
+        "timestamp": "2026-06-08 23:07:11"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Dark Souls III",
+            "Elden Ring",
+            "Katana ZERO",
+            "Apex Legends",
+            "Hades"
+        ],
+        "timestamp": "2026-06-08 23:07:40"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Apex Legends",
+            "Elden Ring",
+            "Katana ZERO",
+            "Hades",
+            "Dark Souls III"
+        ],
+        "timestamp": "2026-06-08 23:13:44"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: LOW, Age: Kids",
+        "games": [
+            "Minecraft",
+            "LEGO Worlds",
+            "Roblox",
+            "Luigi's Mansion 3",
+            "Stardew Valley"
+        ],
+        "timestamp": "2026-06-08 23:14:07"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: Ready for adventure!...",
+        "games": [
+            "Monster Hunter World",
+            "Hades",
+            "God of War Ragnar\u00f6k",
+            "DOOM Eternal",
+            "Elden Ring"
+        ],
+        "timestamp": "2026-06-08 23:15:39"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Hades",
+            "Katana ZERO",
+            "Elden Ring",
+            "Apex Legends",
+            "Dark Souls III"
+        ],
+        "timestamp": "2026-06-08 23:18:07"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Focused",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "Elden Ring",
+            "Hades"
+        ],
+        "timestamp": "2026-06-08 23:21:46"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Angry",
+        "details": "Energy:3, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Apex Legends",
+            "Hades",
+            "Dark Souls III",
+            "Elden Ring",
+            "Katana ZERO"
+        ],
+        "timestamp": "2026-06-08 23:22:10"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Hades",
+            "God of War Ragnar\u00f6k",
+            "Monster Hunter World",
+            "Elden Ring",
+            "DOOM Eternal"
+        ],
+        "timestamp": "2026-06-08 23:25:28"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: LOW, Age: Young Adult",
+        "games": [
+            "Cyberpunk 2077",
+            "The Witcher 3: Wild Hunt",
+            "Baldur's Gate 3",
+            "GTA V",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-06-08 23:25:52"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Hades",
+            "Katana ZERO",
+            "Dark Souls III",
+            "Elden Ring",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-06-08 23:32:00"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Excited",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Monster Hunter World",
+            "Elden Ring",
+            "Hades",
+            "God of War Ragnar\u00f6k",
+            "DOOM Eternal"
+        ],
+        "timestamp": "2026-06-08 23:43:27"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "GTA V",
+            "Cyberpunk 2077",
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-06-09 07:05:27"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "GTA V",
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-06-09 11:22:21"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Bored",
+        "details": "Energy:2, Stress:1, AgeFactor:Young Adult",
+        "games": [
+            "Valheim",
+            "Destiny 2",
+            "DayZ",
+            "ARK Survival Evolved",
+            "Rust"
+        ],
+        "timestamp": "2026-06-09 11:23:34"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Happy",
+        "details": "Query: i am happy...",
+        "games": [
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "The Witcher 3: Wild Hunt",
+            "Red Dead Redemption 2",
+            "GTA V"
+        ],
+        "timestamp": "2026-06-09 11:24:35"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Dark Souls III",
+            "Katana ZERO",
+            "Hades",
+            "Elden Ring",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-06-09 11:58:25"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Angry",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "Elden Ring",
+            "Katana ZERO",
+            "Dark Souls III",
+            "Hades",
+            "Apex Legends"
+        ],
+        "timestamp": "2026-06-22 09:25:42"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Relaxed",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "Subnautica",
+            "Fallout 4",
+            "Abz\u00fb",
+            "No Man's Sky",
+            "Skyrim"
+        ],
+        "timestamp": "2026-06-22 09:26:14"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Cyberpunk 2077",
+            "GTA V",
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt",
+            "Baldur's Gate 3"
+        ],
+        "timestamp": "2026-06-22 09:27:41"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Happy",
+        "details": "Query: happy...",
+        "games": [
+            "Red Dead Redemption 2",
+            "GTA V",
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "The Witcher 3: Wild Hunt"
+        ],
+        "timestamp": "2026-06-22 11:44:57"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Angry",
+        "details": "Energy:3, Stress:3, AgeFactor:Young Adult",
+        "games": [
+            "Dark Souls III",
+            "Katana ZERO",
+            "Hades",
+            "Apex Legends",
+            "Elden Ring"
+        ],
+        "timestamp": "2026-06-22 12:41:52"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Stressed",
+        "details": "Intensity: MEDIUM, Age: Young Adult",
+        "games": [
+            "No Man's Sky",
+            "Skyrim",
+            "Stardew Valley",
+            "Subnautica",
+            "Outer Wilds"
+        ],
+        "timestamp": "2026-06-23 06:32:23"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Excited",
+        "details": "Query: Ready for adventure!...",
+        "games": [
+            "DOOM Eternal",
+            "Monster Hunter World",
+            "Elden Ring",
+            "God of War Ragnar\u00f6k",
+            "Hades"
+        ],
+        "timestamp": "2026-06-23 06:32:35"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Red Dead Redemption 2",
+            "Baldur's Gate 3",
+            "Cyberpunk 2077",
+            "The Witcher 3: Wild Hunt",
+            "GTA V"
+        ],
+        "timestamp": "2026-06-23 06:33:00"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "GTA V",
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077",
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2"
+        ],
+        "timestamp": "2026-06-23 07:21:10"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Bored",
+        "details": "Query: Bored at home...",
+        "games": [
+            "DayZ",
+            "Rust",
+            "ARK Survival Evolved",
+            "Valheim",
+            "Destiny 2"
+        ],
+        "timestamp": "2026-06-23 07:21:15"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Stressed",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "Skyrim",
+            "Subnautica",
+            "No Man's Sky",
+            "Outer Wilds",
+            "Stardew Valley"
+        ],
+        "timestamp": "2026-06-23 09:47:59"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Happy",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "GTA V",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-06-23 10:35:14"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Quick Scan",
+        "mood": "Bored",
+        "details": "Intensity: HIGH, Age: Young Adult",
+        "games": [
+            "ARK Survival Evolved",
+            "DayZ",
+            "Rust"
+        ],
+        "timestamp": "2026-06-23 10:35:46"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Bored",
+        "details": "Energy:2, Stress:1, AgeFactor:Young Adult",
+        "games": [
+            "Destiny 2",
+            "DayZ",
+            "Valheim",
+            "ARK Survival Evolved",
+            "Rust"
+        ],
+        "timestamp": "2026-06-23 10:37:46"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Happy",
+        "details": "Query: happy games...",
+        "games": [
+            "GTA V",
+            "Baldur's Gate 3",
+            "Red Dead Redemption 2",
+            "The Witcher 3: Wild Hunt",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-06-23 10:38:29"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "AI Chat",
+        "mood": "Sad",
+        "details": "Query: sad games...",
+        "games": [
+            "The Last of Us Part I",
+            "Disco Elysium",
+            "What Remains of Edith Finch",
+            "Hollow Knight",
+            "Gris"
+        ],
+        "timestamp": "2026-06-23 10:38:40"
+    },
+    {
+        "email": "kiran@gmail.com",
+        "type": "Mood Test",
+        "mood": "Happy",
+        "details": "Energy:2, Stress:2, AgeFactor:Young Adult",
+        "games": [
+            "Red Dead Redemption 2",
+            "Baldur's Gate 3",
+            "The Witcher 3: Wild Hunt",
+            "GTA V",
+            "Cyberpunk 2077"
+        ],
+        "timestamp": "2026-06-23 11:16:50"
+    }
+]

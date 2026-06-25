@@ -1,0 +1,90 @@
+[
+  {
+    "id": 1,
+    "name": "Administrator",
+    "email": "admin@moodoutlaw.com",
+    "password": "admin123",
+    "role": "admin",
+    "status": "active"
+  },
+  {
+    "id": 2,
+    "name": "Player One",
+    "email": "player@moodgrid.com",
+    "password": "player123",
+    "role": "user",
+    "status": "active"
+  },
+  {
+    "id": 3,
+    "name": "kiran",
+    "email": "saikirane@gmail.com",
+    "password": "kiran@99",
+    "role": "user",
+    "status": "active"
+  },
+  {
+    "id": 4,
+    "name": "gamer",
+    "email": "gamer.123@gmail.com",
+    "password": "Mood@011",
+    "role": "user",
+    "status": "active"
+  },
+  {
+    "id": 5,
+    "name": "kiran",
+    "email": "kiran@gmail.com",
+    "password": "Kiran@99",
+    "role": "user",
+    "status": "active",
+    "age": 23,
+    "age_group": "Young Adult",
+    "gender": "Male"
+  },
+  {
+    "name": "jai",
+    "email": ".@",
+    "password": ".",
+    "role": "user",
+    "status": "active"
+  },
+  {
+    "name": "sk",
+    "email": "sk@.in",
+    "password": ".",
+    "role": "user",
+    "status": "active"
+  },
+  {
+    "id": 6,
+    "name": "saikiran",
+    "email": ".",
+    "password": ".",
+    "age": 23,
+    "age_group": "Young Adult",
+    "role": "user",
+    "status": "active"
+  },
+  {
+    "id": 7,
+    "name": "sampath",
+    "email": "sam@.in",
+    "password": "sam",
+    "age": 9,
+    "age_group": "Kids",
+    "role": "user",
+    "status": "active"
+  },
+  {
+    "id": 8,
+    "name": "marc",
+    "email": "marc@",
+    "password": ".",
+    "age": 25,
+    "age_group": "Young Adult",
+    "gender": "Female",
+    "role": "user",
+    "status": "active"
+  }
+]
